@@ -1,0 +1,577 @@
+<!doctype doctype>
+<html lang="es" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEGAL RURAL - Derecho al alcance de la comunidad</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+    
+    * {
+      font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    }
+    
+    .gradient-bg {
+      background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+    }
+    
+    .card-shadow {
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .card-shadow:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    }
+    
+    .btn-primary {
+      background: #4a7c2c;
+      transition: all 0.3s ease;
+    }
+    
+    .btn-primary:hover {
+      background: #3d6824;
+      transform: scale(1.02);
+    }
+    
+    .btn-secondary {
+      background: #8b7355;
+      transition: all 0.3s ease;
+    }
+    
+    .btn-secondary:hover {
+      background: #6f5c44;
+      transform: scale(1.02);
+    }
+    
+    .step-number {
+      background: linear-gradient(135deg, #4a7c2c 0%, #5d9c38 100%);
+      box-shadow: 0 4px 15px rgba(74, 124, 44, 0.3);
+    }
+    
+    .section-title {
+      position: relative;
+      display: inline-block;
+    }
+    
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 60px;
+      height: 4px;
+      background: #4a7c2c;
+      border-radius: 2px;
+    }
+    
+    @media (max-width: 768px) {
+      .hero-title {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full w-full overflow-auto" style="margin: 0; padding: 0; background: #f8f6f3;">
+  <div style="width: 100%; min-height: 100%;"><!-- Header -->
+   <header class="gradient-bg text-white py-4 px-6 sticky top-0 z-50" style="box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+     <div class="flex items-center gap-3">
+      <svg width="40" height="40" viewbox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="40" height="40" rx="8" fill="white" fill-opacity="0.15" /> <path d="M20 10L12 16V30H17V23H23V30H28V16L20 10Z" fill="white" /> <path d="M15 18H25V20H15V18Z" fill="#4a7c2c" />
+      </svg>
+      <div>
+       <h1 class="text-xl font-bold tracking-tight">LEGAL RURAL</h1>
+       <p class="text-xs text-green-100">Derecho al alcance de la comunidad</p>
+      </div>
+     </div>
+     <nav class="hidden md:flex gap-6 text-sm font-medium"><a href="#inicio" class="hover:text-green-200 transition">Inicio</a> <a href="#servicios" class="hover:text-green-200 transition">Servicios</a> <a href="#citas" class="hover:text-green-200 transition">Citas</a> <a href="#contacto" class="hover:text-green-200 transition">Contacto</a>
+     </nav><button id="menuBtn" class="md:hidden p-2">
+      <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18" />
+      </svg></button>
+    </div><!-- Mobile Menu -->
+    <nav id="mobileMenu" class="hidden md:hidden mt-4 pb-2 border-t border-green-700 pt-4">
+     <div class="flex flex-col gap-3 text-sm font-medium"><a href="#inicio" class="hover:text-green-200 transition py-2">Inicio</a> <a href="#servicios" class="hover:text-green-200 transition py-2">Servicios</a> <a href="#citas" class="hover:text-green-200 transition py-2">Citas</a> <a href="#contacto" class="hover:text-green-200 transition py-2">Contacto</a>
+     </div>
+    </nav>
+   </header><!-- Hero Section -->
+   <section id="inicio" class="gradient-bg text-white py-16 px-6">
+    <div class="max-w-6xl mx-auto text-center">
+     <h2 class="hero-title text-4xl md:text-5xl font-bold mb-6 leading-tight">¿Necesitas ayuda legal sin salir de tu comunidad?</h2>
+     <p class="text-lg md:text-xl mb-10 max-w-3xl mx-auto text-green-50 leading-relaxed">LEGAL RURAL acerca la justicia a las zonas rurales mediante asesoría jurídica accesible, presencial y digital.</p>
+     <div class="flex flex-col sm:flex-row gap-4 justify-center items-center"><button id="advisoryBtn" class="btn-primary text-white px-8 py-4 rounded-lg font-semibold text-lg w-full sm:w-auto"> 📝 Solicitar asesoría </button> <button id="appointmentBtn" class="btn-secondary text-white px-8 py-4 rounded-lg font-semibold text-lg w-full sm:w-auto"> 📅 Agendar cita </button> <a href="#conoce-derechos" class="bg-white text-green-800 px-8 py-4 rounded-lg font-semibold text-lg w-full sm:w-auto hover:bg-green-50 transition text-center"> 📚 Conocer mis derechos </a>
+     </div>
+    </div>
+   </section><!-- Services Section -->
+   <section id="servicios" class="py-16 px-6 bg-white">
+    <div class="max-w-6xl mx-auto">
+     <h2 class="section-title text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">Nuestros Servicios Jurídicos</h2>
+     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="card-shadow bg-white p-6 rounded-xl border-2 border-green-100">
+       <div class="text-4xl mb-4">
+        ⚖️
+       </div>
+       <h3 class="text-xl font-semibold mb-2 text-gray-800">Asesoría Legal Básica</h3>
+       <p class="text-gray-600 leading-relaxed">Orientación legal clara sobre tus derechos y obligaciones</p>
+      </div>
+      <div class="card-shadow bg-white p-6 rounded-xl border-2 border-green-100">
+       <div class="text-4xl mb-4">
+        🌾
+       </div>
+       <h3 class="text-xl font-semibold mb-2 text-gray-800">Conflictos de Tierras</h3>
+       <p class="text-gray-600 leading-relaxed">Resolución de disputas territoriales y agrarias</p>
+      </div>
+      <div class="card-shadow bg-white p-6 rounded-xl border-2 border-green-100">
+       <div class="text-4xl mb-4">
+        🏠
+       </div>
+       <h3 class="text-xl font-semibold mb-2 text-gray-800">Violencia Familiar</h3>
+       <p class="text-gray-600 leading-relaxed">Protección y asesoría en casos de violencia doméstica</p>
+      </div>
+      <div class="card-shadow bg-white p-6 rounded-xl border-2 border-green-100">
+       <div class="text-4xl mb-4">
+        👷
+       </div>
+       <h3 class="text-xl font-semibold mb-2 text-gray-800">Derechos Laborales</h3>
+       <p class="text-gray-600 leading-relaxed">Defensa de tus derechos como trabajador</p>
+      </div>
+      <div class="card-shadow bg-white p-6 rounded-xl border-2 border-green-100">
+       <div class="text-4xl mb-4">
+        📄
+       </div>
+       <h3 class="text-xl font-semibold mb-2 text-gray-800">Trámites Legales</h3>
+       <p class="text-gray-600 leading-relaxed">Apoyo en gestiones y documentación legal</p>
+      </div>
+      <div class="card-shadow bg-white p-6 rounded-xl border-2 border-green-100">
+       <div class="text-4xl mb-4">
+        🤝
+       </div>
+       <h3 class="text-xl font-semibold mb-2 text-gray-800">Mediación Comunitaria</h3>
+       <p class="text-gray-600 leading-relaxed">Resolución pacífica de conflictos vecinales</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- How It Works Section -->
+   <section id="citas" class="py-16 px-6" style="background: #f0ede8;">
+    <div class="max-w-5xl mx-auto">
+     <h2 class="section-title text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">¿Cómo Funciona?</h2>
+     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="text-center">
+       <div class="step-number w-16 h-16 rounded-full text-white text-2xl font-bold flex items-center justify-center mx-auto mb-4">
+        1
+       </div>
+       <div class="text-5xl mb-4">
+        📱
+       </div>
+       <h3 class="text-lg font-semibold mb-2 text-gray-800">Solicita asesoría</h3>
+       <p class="text-gray-600 text-sm leading-relaxed">Desde tu celular o computadora</p>
+      </div>
+      <div class="text-center">
+       <div class="step-number w-16 h-16 rounded-full text-white text-2xl font-bold flex items-center justify-center mx-auto mb-4">
+        2
+       </div>
+       <div class="text-5xl mb-4">
+        💬
+       </div>
+       <h3 class="text-lg font-semibold mb-2 text-gray-800">Recibe orientación</h3>
+       <p class="text-gray-600 text-sm leading-relaxed">Legal clara y sencilla</p>
+      </div>
+      <div class="text-center">
+       <div class="step-number w-16 h-16 rounded-full text-white text-2xl font-bold flex items-center justify-center mx-auto mb-4">
+        3
+       </div>
+       <div class="text-5xl mb-4">
+        📅
+       </div>
+       <h3 class="text-lg font-semibold mb-2 text-gray-800">Agenda tu cita</h3>
+       <p class="text-gray-600 text-sm leading-relaxed">Virtual o presencial</p>
+      </div>
+      <div class="text-center">
+       <div class="step-number w-16 h-16 rounded-full text-white text-2xl font-bold flex items-center justify-center mx-auto mb-4">
+        4
+       </div>
+       <div class="text-5xl mb-4">
+        📋
+       </div>
+       <h3 class="text-lg font-semibold mb-2 text-gray-800">Da seguimiento</h3>
+       <p class="text-gray-600 text-sm leading-relaxed">A tu caso en línea</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Mission and Vision Section -->
+   <section class="py-16 px-6 bg-gradient-to-br from-green-800 to-green-900 text-white">
+    <div class="max-w-6xl mx-auto">
+     <div class="grid grid-cols-1 md:grid-cols-2 gap-8"><!-- Mission -->
+      <div class="bg-white bg-opacity-10 backdrop-blur-sm p-8 rounded-2xl border-2 border-white border-opacity-20">
+       <div class="text-5xl mb-4">
+        🎯
+       </div>
+       <h3 class="text-2xl font-bold mb-4 text-green-100">Nuestra Misión</h3>
+       <p class="text-green-50 leading-relaxed">Brindar servicios jurídicos accesibles, claros y oportunos a las comunidades rurales, mediante un modelo de atención híbrido (presencial y digital), que permita a las personas conocer, ejercer y defender sus derechos sin que la distancia, los costos o la falta de información sean una barrera para acceder a la justicia.</p>
+      </div><!-- Vision -->
+      <div class="bg-white bg-opacity-10 backdrop-blur-sm p-8 rounded-2xl border-2 border-white border-opacity-20">
+       <div class="text-5xl mb-4">
+        🌱
+       </div>
+       <h3 class="text-2xl font-bold mb-4 text-green-100">Nuestra Visión</h3>
+       <p class="text-green-50 leading-relaxed">Ser un referente de justicia social y acceso al derecho en zonas rurales, reconocido por acercar servicios jurídicos de calidad a las comunidades más alejadas, promoviendo la equidad, el empoderamiento legal y el uso de la tecnología como herramienta para construir una sociedad más justa e inclusiva.</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Benefits Section -->
+   <section class="py-16 px-6 bg-white">
+    <div class="max-w-6xl mx-auto">
+     <h2 class="section-title text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">Beneficios para la Comunidad</h2>
+     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="flex items-start gap-4 p-6 bg-green-50 rounded-xl">
+       <div class="text-4xl flex-shrink-0">
+        💰
+       </div>
+       <div>
+        <h3 class="text-lg font-semibold mb-1 text-gray-800">Menos gastos de traslado</h3>
+        <p class="text-gray-600 text-sm">Ahorra tiempo y dinero con consultas virtuales</p>
+       </div>
+      </div>
+      <div class="flex items-start gap-4 p-6 bg-green-50 rounded-xl">
+       <div class="text-4xl flex-shrink-0">
+        ⚡
+       </div>
+       <div>
+        <h3 class="text-lg font-semibold mb-1 text-gray-800">Atención rápida</h3>
+        <p class="text-gray-600 text-sm">Respuesta inmediata a tus consultas legales</p>
+       </div>
+      </div>
+      <div class="flex items-start gap-4 p-6 bg-green-50 rounded-xl">
+       <div class="text-4xl flex-shrink-0">
+        ✅
+       </div>
+       <div>
+        <h3 class="text-lg font-semibold mb-1 text-gray-800">Información clara</h3>
+        <p class="text-gray-600 text-sm">Lenguaje sencillo, sin términos complicados</p>
+       </div>
+      </div>
+      <div class="flex items-start gap-4 p-6 bg-green-50 rounded-xl">
+       <div class="text-4xl flex-shrink-0">
+        🎯
+       </div>
+       <div>
+        <h3 class="text-lg font-semibold mb-1 text-gray-800">Acceso a la justicia</h3>
+        <p class="text-gray-600 text-sm">Servicios legales al alcance de todos</p>
+       </div>
+      </div>
+      <div class="flex items-start gap-4 p-6 bg-green-50 rounded-xl">
+       <div class="text-4xl flex-shrink-0">
+        💪
+       </div>
+       <div>
+        <h3 class="text-lg font-semibold mb-1 text-gray-800">Empoderamiento comunitario</h3>
+        <p class="text-gray-600 text-sm">Conoce y ejerce tus derechos</p>
+       </div>
+      </div>
+      <div class="flex items-start gap-4 p-6 bg-green-50 rounded-xl">
+       <div class="text-4xl flex-shrink-0">
+        🤲
+       </div>
+       <div>
+        <h3 class="text-lg font-semibold mb-1 text-gray-800">Atención personalizada</h3>
+        <p class="text-gray-600 text-sm">Cercanía y compromiso con tu caso</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Rights Section -->
+   <section id="conoce-derechos" class="py-16 px-6 bg-white">
+    <div class="max-w-6xl mx-auto">
+     <h2 class="section-title text-3xl md:text-4xl font-bold text-center mb-4 text-gray-800">Conoce Tus Derechos</h2>
+     <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto text-lg">La información es poder. Conocer tus derechos es el primer paso para defenderlos.</p>
+     <div class="grid grid-cols-1 md:grid-cols-2 gap-6"><!-- Right 1 -->
+      <div class="card-shadow bg-gradient-to-br from-green-50 to-white p-6 rounded-xl border-2 border-green-100">
+       <div class="flex items-start gap-4">
+        <div class="text-4xl flex-shrink-0">
+         🧑‍🌾
+        </div>
+        <div>
+         <h3 class="text-xl font-bold mb-3 text-gray-800">Derecho a la tierra y a la propiedad</h3>
+         <p class="text-gray-700 leading-relaxed">Tienes derecho a la propiedad y posesión legal de tus tierras. Nadie puede quitártelas sin un proceso legal justo. Puedes recibir asesoría para resolver conflictos de linderos, herencias o invasiones.</p>
+        </div>
+       </div>
+      </div><!-- Right 2 -->
+      <div class="card-shadow bg-gradient-to-br from-blue-50 to-white p-6 rounded-xl border-2 border-blue-100">
+       <div class="flex items-start gap-4">
+        <div class="text-4xl flex-shrink-0">
+         👨‍👩‍👧
+        </div>
+        <div>
+         <h3 class="text-xl font-bold mb-3 text-gray-800">Derecho a una vida libre de violencia</h3>
+         <p class="text-gray-700 leading-relaxed">Toda persona tiene derecho a vivir sin violencia física, psicológica o económica. Si sufres violencia familiar, puedes recibir orientación y apoyo legal.</p>
+        </div>
+       </div>
+      </div><!-- Right 3 -->
+      <div class="card-shadow bg-gradient-to-br from-amber-50 to-white p-6 rounded-xl border-2 border-amber-100">
+       <div class="flex items-start gap-4">
+        <div class="text-4xl flex-shrink-0">
+         👷
+        </div>
+        <div>
+         <h3 class="text-xl font-bold mb-3 text-gray-800">Derechos laborales</h3>
+         <p class="text-gray-700 leading-relaxed">Tienes derecho a un trabajo digno, pago justo, afiliación y respeto a tu jornada laboral. Nadie puede despedirte injustamente ni negarte tus beneficios legales.</p>
+        </div>
+       </div>
+      </div><!-- Right 4 -->
+      <div class="card-shadow bg-gradient-to-br from-purple-50 to-white p-6 rounded-xl border-2 border-purple-100">
+       <div class="flex items-start gap-4">
+        <div class="text-4xl flex-shrink-0">
+         📄
+        </div>
+        <div>
+         <h3 class="text-xl font-bold mb-3 text-gray-800">Derecho a la identidad y trámites legales</h3>
+         <p class="text-gray-700 leading-relaxed">Tienes derecho a contar con tus documentos legales y a realizar trámites como actas, poderes, contratos o herencias con asesoría adecuada.</p>
+        </div>
+       </div>
+      </div><!-- Right 5 -->
+      <div class="card-shadow bg-gradient-to-br from-red-50 to-white p-6 rounded-xl border-2 border-red-100">
+       <div class="flex items-start gap-4">
+        <div class="text-4xl flex-shrink-0">
+         ⚖️
+        </div>
+        <div>
+         <h3 class="text-xl font-bold mb-3 text-gray-800">Derecho al acceso a la justicia</h3>
+         <p class="text-gray-700 leading-relaxed">Todas las personas tienen derecho a recibir orientación legal y a defenderse ante la ley, sin importar su lugar de residencia o situación económica.</p>
+        </div>
+       </div>
+      </div><!-- Right 6 -->
+      <div class="card-shadow bg-gradient-to-br from-teal-50 to-white p-6 rounded-xl border-2 border-teal-100">
+       <div class="flex items-start gap-4">
+        <div class="text-4xl flex-shrink-0">
+         📱
+        </div>
+        <div>
+         <h3 class="text-xl font-bold mb-3 text-gray-800">Derecho a recibir información clara</h3>
+         <p class="text-gray-700 leading-relaxed">Tienes derecho a que se te explique la ley de manera clara y sencilla, para que puedas tomar decisiones informadas sobre tu caso.</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Lawyer Section -->
+   <section class="py-16 px-6" style="background: linear-gradient(135deg, #f8f6f3 0%, #ebe7df 100%);">
+    <div class="max-w-4xl mx-auto">
+     <div class="card-shadow bg-white rounded-2xl overflow-hidden">
+      <div class="md:flex">
+       <div class="md:w-2/5 bg-gradient-to-br from-green-700 to-green-900 flex items-center justify-center p-12">
+        <div class="text-center">
+         <div class="w-40 h-40 bg-white rounded-full mx-auto mb-4 flex items-center justify-center">
+          <svg width="100" height="100" viewbox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="35" r="15" fill="#4a7c2c" /> <path d="M30 80C30 65 38 58 50 58C62 58 70 65 70 80" fill="#4a7c2c" /> <rect x="42" y="48" width="16" height="8" fill="#8b7355" />
+          </svg>
+         </div>
+         <div class="text-white">
+          <p class="text-sm font-medium text-green-200 mb-1">Abogado</p>
+          <p class="text-2xl font-bold">Byron Campuzano</p>
+         </div>
+        </div>
+       </div>
+       <div class="md:w-3/5 p-8">
+        <h2 class="text-2xl md:text-3xl font-bold mb-4 text-gray-800">Tu Abogado de Confianza</h2>
+        <p class="text-gray-600 leading-relaxed mb-6">Abogado comprometido con la justicia social y el acceso al derecho en comunidades rurales. Con experiencia en derecho agrario, familiar y laboral, trabajando cada día para que la justicia llegue a quienes más lo necesitan.</p><button id="lawyerContactBtn" class="btn-primary text-white px-8 py-3 rounded-lg font-semibold hover:shadow-lg transition w-full md:w-auto"> 💼 Hablar con el abogado </button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Contact Section -->
+   <section id="contacto" class="py-16 px-6 bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+     <h2 class="section-title text-3xl md:text-4xl font-bold mb-8 text-gray-800">Contáctanos Ahora</h2>
+     <div class="card-shadow bg-gradient-to-br from-green-50 to-green-100 p-10 rounded-2xl border-2 border-green-200">
+      <div class="text-6xl mb-4">
+       📞
+      </div>
+      <p class="text-gray-700 text-lg mb-4 font-medium">Atención jurídica presencial y virtual</p><a href="tel:0992196419" class="text-4xl md:text-5xl font-bold text-green-800 hover:text-green-600 transition block mb-6"> 0992196419 </a>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center"><button id="contactBtn" class="btn-primary text-white px-8 py-4 rounded-lg font-semibold text-lg hover:shadow-lg transition"> 📞 Contactar ahora </button>
+      </div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="gradient-bg text-white py-12 px-6">
+    <div class="max-w-6xl mx-auto text-center">
+     <div class="flex items-center justify-center gap-3 mb-6">
+      <svg width="40" height="40" viewbox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="40" height="40" rx="8" fill="white" fill-opacity="0.15" /> <path d="M20 10L12 16V30H17V23H23V30H28V16L20 10Z" fill="white" /> <path d="M15 18H25V20H15V18Z" fill="#4a7c2c" />
+      </svg>
+      <div class="text-left">
+       <h3 class="text-2xl font-bold">LEGAL RURAL</h3>
+       <p class="text-sm text-green-100">Derecho al alcance de la comunidad</p>
+      </div>
+     </div>
+     <p class="text-lg md:text-xl font-medium text-green-50 leading-relaxed max-w-3xl mx-auto mb-8">"La justicia no es un privilegio, es un derecho accesible para todos."</p>
+     <div class="border-t border-green-700 pt-6 text-sm text-green-100">
+      <p>©️ 2025 LEGAL RURAL. Todos los derechos reservados.</p>
+      <p class="mt-2">Ab. Byron Campuzano - Justicia al alcance de tu comunidad</p>
+     </div>
+    </div>
+   </footer>
+  </div><!-- Contact Modal -->
+  <div id="contactModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50" style="backdrop-filter: blur(4px);">
+   <div class="bg-white rounded-2xl max-w-lg w-full p-8 relative" style="max-height: 90vh; overflow-y: auto;"><button id="closeModal" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-2xl font-bold"> × </button> <!-- Step 1: Initial Confirmation -->
+    <div id="step1" class="text-center">
+     <div class="text-6xl mb-4">
+      ✅
+     </div>
+     <h3 class="text-2xl font-bold mb-4 text-gray-800">Estás dando el primer paso</h3>
+     <p class="text-gray-600 leading-relaxed mb-6">Estás dando el primer paso para defender tus derechos. Un asesor legal se comunicará contigo para brindarte orientación clara y confidencial.</p><button id="continueBtn" class="btn-primary text-white px-8 py-4 rounded-lg font-semibold text-lg w-full hover:shadow-lg transition"> 👉 Continuar al contacto </button>
+    </div><!-- Step 2: Contact Method Selection -->
+    <div id="step2" class="hidden">
+     <div class="text-center mb-6">
+      <div class="text-5xl mb-4">
+       📲
+      </div>
+      <h3 class="text-2xl font-bold mb-4 text-gray-800">¿Cómo deseas contactarnos?</h3>
+      <p class="text-gray-600 text-sm">Puedes elegir el medio que te resulte más cómodo. La atención es clara, respetuosa y confidencial.</p>
+     </div>
+     <div class="space-y-3"><button id="callOption" class="w-full bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white px-6 py-4 rounded-xl font-semibold text-lg transition flex items-center justify-center gap-3"> <span class="text-2xl">📞</span> <span>Llamada telefónica</span> </button> <button id="whatsappOption" class="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white px-6 py-4 rounded-xl font-semibold text-lg transition flex items-center justify-center gap-3"> <span class="text-2xl">💬</span> <span>WhatsApp</span> </button> <button id="appointmentOption" class="w-full bg-gradient-to-r from-purple-500 to-purple-600 hover:from-purple-600 hover:to-purple-700 text-white px-6 py-4 rounded-xl font-semibold text-lg transition flex items-center justify-center gap-3"> <span class="text-2xl">📅</span> <span>Agendar cita</span> </button>
+     </div>
+    </div><!-- Step 3: Contact Details -->
+    <div id="step3" class="hidden text-center">
+     <div class="text-5xl mb-4">
+      📲
+     </div>
+     <h3 class="text-2xl font-bold mb-4 text-gray-800">Contacto directo con LEGAL RURAL</h3>
+     <div class="bg-green-50 p-6 rounded-xl mb-6 border-2 border-green-200">
+      <p class="text-gray-700 font-semibold mb-2">Ab. Byron Campuzano</p><a href="tel:0992196419" class="text-3xl font-bold text-green-800 hover:text-green-600 transition block mb-4"> 📞 0992196419 </a>
+      <p class="text-gray-600 text-sm">Horario de atención flexible para comunidades rurales.</p>
+     </div><button id="finalContactBtn" class="btn-primary text-white px-8 py-4 rounded-lg font-semibold text-lg w-full hover:shadow-lg transition"> 👉 Contactar ahora </button>
+    </div>
+   </div>
+  </div>
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    
+    // Close mobile menu when clicking on a link
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+    
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+    
+    // Contact Modal Functionality
+    const contactModal = document.getElementById('contactModal');
+    const closeModalBtn = document.getElementById('closeModal');
+    const step1 = document.getElementById('step1');
+    const step2 = document.getElementById('step2');
+    const step3 = document.getElementById('step3');
+    
+    const advisoryBtn = document.getElementById('advisoryBtn');
+    const appointmentBtn = document.getElementById('appointmentBtn');
+    const lawyerContactBtn = document.getElementById('lawyerContactBtn');
+    const contactBtn = document.getElementById('contactBtn');
+    
+    const continueBtn = document.getElementById('continueBtn');
+    const callOption = document.getElementById('callOption');
+    const whatsappOption = document.getElementById('whatsappOption');
+    const appointmentOption = document.getElementById('appointmentOption');
+    const finalContactBtn = document.getElementById('finalContactBtn');
+    
+    let selectedMethod = '';
+    
+    // Open modal functions
+    function openModal() {
+      contactModal.classList.remove('hidden');
+      showStep(1);
+      document.body.style.overflow = 'hidden';
+    }
+    
+    function closeModal() {
+      contactModal.classList.add('hidden');
+      document.body.style.overflow = 'auto';
+    }
+    
+    function showStep(stepNumber) {
+      step1.classList.add('hidden');
+      step2.classList.add('hidden');
+      step3.classList.add('hidden');
+      
+      if (stepNumber === 1) {
+        step1.classList.remove('hidden');
+      } else if (stepNumber === 2) {
+        step2.classList.remove('hidden');
+      } else if (stepNumber === 3) {
+        step3.classList.remove('hidden');
+      }
+    }
+    
+    // Event listeners for opening modal
+    advisoryBtn.addEventListener('click', openModal);
+    appointmentBtn.addEventListener('click', openModal);
+    lawyerContactBtn.addEventListener('click', openModal);
+    contactBtn.addEventListener('click', openModal);
+    
+    // Close modal
+    closeModalBtn.addEventListener('click', closeModal);
+    contactModal.addEventListener('click', (e) => {
+      if (e.target === contactModal) {
+        closeModal();
+      }
+    });
+    
+    // Continue to step 2
+    continueBtn.addEventListener('click', () => {
+      showStep(2);
+    });
+    
+    // Handle contact method selection
+    callOption.addEventListener('click', () => {
+      selectedMethod = 'call';
+      showStep(3);
+    });
+    
+    whatsappOption.addEventListener('click', () => {
+      selectedMethod = 'whatsapp';
+      showStep(3);
+    });
+    
+    appointmentOption.addEventListener('click', () => {
+      selectedMethod = 'appointment';
+      showStep(3);
+    });
+    
+    // Final contact action
+    finalContactBtn.addEventListener('click', () => {
+      if (selectedMethod === 'call') {
+        window.location.href = 'tel:0992196419';
+      } else if (selectedMethod === 'whatsapp') {
+        window.open('https://wa.me/593992196419?text=Hola,%20necesito%20asesoría%20legal', '_blank', 'noopener,noreferrer');
+      } else {
+        window.open('https://wa.me/593992196419?text=Hola,%20quisiera%20agendar%20una%20cita', '_blank', 'noopener,noreferrer');
+      }
+      closeModal();
+    });
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9bde0c32679995c5',t:'MTc2ODQwMzI5NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
